@@ -1,6 +1,6 @@
 ### Hi there I'm Florian Kolb
 ---
-:computer: I'm a Junior Backend / Full-stack Developer
+:computer: I'm a Backend / Full-stack Developer
 
 ## 🔧 Technologies & Tools
 ![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=2bbc8a)
