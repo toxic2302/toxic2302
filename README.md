@@ -21,8 +21,4 @@
 
 ## &#x1f4c8; GitHub Stats
 
-[![toxic2302's github stats](https://github-readme-stats.vercel.app/api?username=toxic2302&show_icons=true&theme=gotham)](https://github.com/toxic2302/github-readme-stats)
-
-<!--
-[![Top Langs (Public Repos)](https://github-readme-stats.vercel.app/api/top-langs/?username=toxic2302&hide=assembly&show_icons=true&theme=gotham)](https://github.com/toxic2302/github-readme-stats)
--->
+![GitHub Stats Card](https://ghstats.dev/api/card?username=toxic2302&theme=sunset)
